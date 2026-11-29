@@ -16,7 +16,6 @@ interface GalleryPhotoSlotConfig {
     | "lower-right";
   readonly assetId: AssetId;
   readonly layerName: string;
-  readonly revealGroup: number;
   readonly positionClass: string;
   readonly sizes: string;
 }
@@ -26,7 +25,6 @@ const GALLERY_PHOTO_LAYOUT: readonly GalleryPhotoSlotConfig[] = [
     slot: "center-large",
     assetId: "gallery-1",
     layerName: "central-portrait",
-    revealGroup: 1,
     positionClass: "left-[30.5%] top-0 w-[39%] z-4",
     sizes: "(max-width: 768px) 39vw, 320px",
   },
@@ -34,7 +32,6 @@ const GALLERY_PHOTO_LAYOUT: readonly GalleryPhotoSlotConfig[] = [
     slot: "upper-left",
     assetId: "gallery-2",
     layerName: "upper-left-photo",
-    revealGroup: 2,
     positionClass: "left-[1.2%] top-[21.5%] w-[29.7%] z-3",
     sizes: "(max-width: 768px) 30vw, 245px",
   },
@@ -42,7 +39,6 @@ const GALLERY_PHOTO_LAYOUT: readonly GalleryPhotoSlotConfig[] = [
     slot: "upper-right",
     assetId: "gallery-3",
     layerName: "upper-right-photo",
-    revealGroup: 2,
     positionClass: "left-[70.3%] top-[22%] w-[28.2%] z-3",
     sizes: "(max-width: 768px) 28vw, 232px",
   },
@@ -50,7 +46,6 @@ const GALLERY_PHOTO_LAYOUT: readonly GalleryPhotoSlotConfig[] = [
     slot: "lower-left",
     assetId: "gallery-4",
     layerName: "lower-left-photo",
-    revealGroup: 3,
     positionClass: "left-[2%] top-[62.6%] w-[28%] z-3",
     sizes: "(max-width: 768px) 28vw, 230px",
   },
@@ -58,7 +53,6 @@ const GALLERY_PHOTO_LAYOUT: readonly GalleryPhotoSlotConfig[] = [
     slot: "lower-right",
     assetId: "gallery-6",
     layerName: "lower-right-photo",
-    revealGroup: 3,
     positionClass: "left-[69.5%] top-[62.6%] w-[27.8%] z-3",
     sizes: "(max-width: 768px) 28vw, 228px",
   },
@@ -66,7 +60,6 @@ const GALLERY_PHOTO_LAYOUT: readonly GalleryPhotoSlotConfig[] = [
     slot: "center-lower",
     assetId: "gallery-5",
     layerName: "lower-center-photo",
-    revealGroup: 4,
     positionClass: "left-[31.9%] top-[52.4%] w-[36.2%] z-4",
     sizes: "(max-width: 768px) 36vw, 298px",
   },
@@ -154,12 +147,12 @@ export function Gallery({ config }: GallerySectionProps) {
 
       {/* Z10 — Editorial Heading, Asymmetric 6-Photo Stage & Lower Divider */}
       <div className="relative z-10 mx-auto flex w-full max-w-[920px] flex-col items-center text-center pt-[4.2vw] md:pt-12 lg:pt-14 pb-[19vw] md:pb-[clamp(165px,18.5vw,330px)]">
-        {/* Step 1 Reveal Target: Lotus, Eyebrow, Divider & Script Heading */}
+        {/* Lotus, Eyebrow, Divider & Script Heading */}
         <div
           data-gallery-layer="heading"
           className="flex w-full flex-col items-center px-5"
         >
-          <div data-reveal-item className="flex w-full flex-col items-center">
+          <div className="flex w-full flex-col items-center">
             <div
               aria-hidden="true"
               className="decorative-layer mb-[2.8vw] md:mb-3.5 w-[9.5vw] max-w-[52px] md:w-12"
@@ -193,10 +186,9 @@ export function Gallery({ config }: GallerySectionProps) {
             </h2>
           </div>
 
-          {/* Step 2 Reveal Target: Supporting Narrative Copy */}
+          {/* Supporting Narrative Copy */}
           <p
             data-gallery-layer="heading-intro"
-            data-reveal-item
             className="mt-[0.6vw] md:mt-1.5 max-w-[68vw] md:max-w-[440px] font-invitation-body text-maroon/95 text-[clamp(0.68rem,2.9vw,1.04rem)] leading-[1.58] text-balance"
           >
             {config.galleryIntro}
@@ -209,10 +201,9 @@ export function Gallery({ config }: GallerySectionProps) {
             <figure
               key={item.slot}
               data-gallery-layer={item.layerName}
-              data-reveal-group={item.revealGroup}
               className={`absolute m-0 ${item.positionClass}`}
             >
-              <div data-reveal-item className="w-full">
+              <div className="w-full">
                 <DecorativeImage
                   assetId={item.assetId}
                   decorative={false}
@@ -225,13 +216,13 @@ export function Gallery({ config }: GallerySectionProps) {
           ))}
         </div>
 
-        {/* Step 7 Reveal Target: Lower Ornamental Divider */}
+        {/* Lower Ornamental Divider */}
         <div
           data-gallery-layer="bottom-divider"
           aria-hidden="true"
           className="decorative-layer mt-[5.2vw] md:mt-10 w-[32vw] max-w-[235px] md:w-52"
         >
-          <div data-reveal-item className="w-full">
+          <div className="w-full">
             <DecorativeImage
               assetId="gallery-bottom-divider"
               decorative

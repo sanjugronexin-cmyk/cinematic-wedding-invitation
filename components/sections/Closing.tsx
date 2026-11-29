@@ -25,7 +25,7 @@ export function Closing({ config }: ClosingSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute bottom-[21.5%] md:bottom-[23%] left-0 z-2 w-[21.5%] md:w-[15%] lg:w-[clamp(140px,12vw,210px)]"
       >
-        <div data-parallax-inner className="w-full origin-bottom-left">
+        <div className="w-full origin-bottom-left">
           <DecorativeImage
             assetId="closing-center-left-tree"
             decorative
@@ -40,7 +40,7 @@ export function Closing({ config }: ClosingSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute bottom-[22%] md:bottom-[23.5%] right-0 z-2 w-[27%] md:w-[18.5%] lg:w-[clamp(170px,14.5vw,255px)]"
       >
-        <div data-parallax-inner className="w-full origin-bottom-right">
+        <div className="w-full origin-bottom-right">
           <DecorativeImage
             assetId="closing-center-right-tree"
             decorative
@@ -56,7 +56,7 @@ export function Closing({ config }: ClosingSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute top-0 left-0 z-5 w-[39%] md:w-[27%] lg:w-[clamp(250px,21vw,375px)]"
       >
-        <div data-parallax-inner className="w-full origin-top-left">
+        <div className="w-full origin-top-left">
           <DecorativeImage
             assetId="closing-top-left-saree"
             decorative
@@ -71,7 +71,7 @@ export function Closing({ config }: ClosingSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute top-0 right-0 z-5 w-[44.5%] md:w-[31%] lg:w-[clamp(285px,24vw,420px)]"
       >
-        <div data-parallax-inner className="w-full origin-top-right">
+        <div className="w-full origin-top-right">
           <DecorativeImage
             assetId="closing-top-right-floral"
             decorative
@@ -83,10 +83,9 @@ export function Closing({ config }: ClosingSectionProps) {
 
       {/* Z10 — Central Heading, Thank-You Message, Dividers & With Love Signature */}
       <div className="relative z-10 mx-auto flex w-full max-w-[820px] flex-col items-center text-center pt-[7.5vw] md:pt-14 lg:pt-16 px-5">
-        {/* Step 2 Reveal Target: Lotus Ornament, "YOUR PRESENCE", "Matters to Us" */}
+        {/* Lotus Ornament, "YOUR PRESENCE", "Matters to Us" */}
         <div
           data-closing-layer="heading"
-          data-reveal-item
           className="flex w-full flex-col items-center"
         >
           <div
@@ -110,10 +109,9 @@ export function Closing({ config }: ClosingSectionProps) {
           </h2>
         </div>
 
-        {/* Step 3 Reveal Target: Top Ornamental Divider */}
+        {/* Top Ornamental Divider */}
         <div
           data-closing-layer="top-divider"
-          data-reveal-item
           aria-hidden="true"
           className="decorative-layer mt-[2.6vw] md:mt-4 mb-[4.5vw] md:mb-6 w-[46vw] max-w-[260px] md:w-60"
         >
@@ -125,19 +123,17 @@ export function Closing({ config }: ClosingSectionProps) {
           />
         </div>
 
-        {/* Step 3 Reveal Target: Thank-You Message */}
+        {/* Thank-You Message */}
         <p
           data-closing-layer="thank-you-message"
-          data-reveal-item
           className="max-w-[73vw] md:max-w-[500px] font-invitation-body text-maroon text-[clamp(0.84rem,3.8vw,1.22rem)] leading-[1.68]"
         >
           {config.closingMessage}
         </p>
 
-        {/* Step 3 Reveal Target: Bottom Ornamental Divider */}
+        {/* Bottom Ornamental Divider */}
         <div
           data-closing-layer="bottom-divider"
-          data-reveal-item
           aria-hidden="true"
           className="decorative-layer mt-[5vw] md:mt-7 mb-[4.8vw] md:mb-6 w-[46vw] max-w-[260px] md:w-60"
         >
@@ -149,10 +145,9 @@ export function Closing({ config }: ClosingSectionProps) {
           />
         </div>
 
-        {/* Step 4 Reveal Target: Unified With Love Signature Graphic */}
+        {/* Unified With Love Signature Graphic */}
         <div
           data-closing-layer="with-love"
-          data-reveal-item
           className="w-[36.5vw] max-w-[220px] md:w-52 select-none"
         >
           <DecorativeImage
@@ -170,10 +165,7 @@ export function Closing({ config }: ClosingSectionProps) {
         data-closing-layer="elephant-temple"
         className="relative z-4 mt-[-3.5vw] md:mt-[-28px] w-full flex justify-center overflow-hidden"
       >
-        <div
-          data-parallax-inner
-          className="w-[106%] sm:w-full max-w-[1600px] shrink-0 origin-bottom"
-        >
+        <div className="w-[106%] sm:w-full max-w-[1600px] shrink-0 origin-bottom">
           <DecorativeImage
             assetId="closing-bottom-elephant-temple"
             decorative={false}

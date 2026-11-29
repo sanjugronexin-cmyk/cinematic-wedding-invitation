@@ -117,12 +117,12 @@ export function CountdownVenue({ config }: CountdownVenueSectionProps) {
 
       {/* Z10 — Central Countdown & Venue Editorial Composition */}
       <div className="relative z-10 mx-auto flex w-full max-w-[920px] flex-col items-center text-center pt-[5.2vw] md:pt-12 lg:pt-14 pb-[21vw] md:pb-[clamp(140px,16vw,220px)]">
-        {/* Step 1 & 2 Reveal Targets: Lotus, "Countdown", "TO OUR WEDDING", Divider */}
+        {/* Lotus, "Countdown", "TO OUR WEDDING", Divider */}
         <div
           data-countdown-layer="countdown-heading"
           className="flex w-full flex-col items-center px-5"
         >
-          <div data-reveal-item className="flex w-full flex-col items-center">
+          <div className="flex w-full flex-col items-center">
             <div
               aria-hidden="true"
               className="decorative-layer mb-[1.8vw] md:mb-2.5 w-[9.5vw] max-w-[52px] md:w-12"
@@ -140,10 +140,7 @@ export function CountdownVenue({ config }: CountdownVenueSectionProps) {
             </h2>
           </div>
 
-          <div
-            data-reveal-item
-            className="mt-[0.6vw] md:mt-1.5 flex w-full flex-col items-center"
-          >
+          <div className="mt-[0.6vw] md:mt-1.5 flex w-full flex-col items-center">
             <p className="font-invitation-heading text-maroon uppercase text-[clamp(0.7rem,3.05vw,1.06rem)] tracking-[0.22em] font-medium">
               To Our Wedding
             </p>
@@ -162,17 +159,16 @@ export function CountdownVenue({ config }: CountdownVenueSectionProps) {
           </div>
         </div>
 
-        {/* Step 3 Reveal Target: Four Ornamental Countdown Frames */}
+        {/* Four Ornamental Countdown Frames */}
         <CountdownTimer
           weddingDateTime={config.weddingDateTime}
           timeZone={config.timeZone}
         />
 
-        {/* Step 4–6 Reveal Targets: Venue Heading, Ornamental Frame & Directions Button */}
+        {/* Venue Heading, Ornamental Frame & Directions Button */}
         <div className="mt-[8.5vw] md:mt-14 lg:mt-16 flex w-full flex-col items-center px-[5.5%] md:px-10">
           <h3
             data-countdown-layer="venue-heading"
-            data-reveal-item
             className="font-invitation-script text-maroon text-[clamp(2.2rem,11.2vw,4.25rem)] leading-[1.08] font-normal px-4 pt-[0.5vw] pb-[1vw] md:pt-1 md:pb-2"
           >
             {config.venue.heading}
@@ -183,7 +179,7 @@ export function CountdownVenue({ config }: CountdownVenueSectionProps) {
             data-countdown-layer="venue-frame"
             className="relative mt-[3.6vw] md:mt-6 w-full max-w-[660px] aspect-[2374/1086] flex items-center justify-center"
           >
-            <div data-reveal-item className="relative h-full w-full">
+            <div className="relative h-full w-full">
               <div
                 aria-hidden="true"
                 className="decorative-layer pointer-events-none absolute inset-0"
@@ -236,7 +232,6 @@ export function CountdownVenue({ config }: CountdownVenueSectionProps) {
             className="mt-[3.4vw] md:mt-7 flex justify-center w-full"
           >
             <a
-              data-reveal-item
               href={config.venue.directionsUrl}
               target="_blank"
               rel="noopener noreferrer"

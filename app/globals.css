@@ -123,12 +123,3 @@ body {
   pointer-events: none;
   user-select: none;
 }
-
-@media (prefers-reduced-motion: reduce) {
-  [data-parallax-inner],
-  [data-reveal-item] {
-    transform: none !important;
-    opacity: 1 !important;
-    transition: none !important;
-  }
-}

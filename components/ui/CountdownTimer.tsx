@@ -114,10 +114,7 @@ export function CountdownTimer({
               data-countdown-layer={unit.layerName}
               className="w-full"
             >
-              <div
-                data-reveal-item
-                className="relative w-full aspect-[842/1314] flex flex-col items-center justify-center text-center"
-              >
+              <div className="relative w-full aspect-[842/1314] flex flex-col items-center justify-center text-center">
                 {/* Original Ornamental Gold Frame */}
                 <div
                   aria-hidden="true"

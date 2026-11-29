@@ -22,7 +22,7 @@ export function Couple({ config }: CoupleSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute top-[20.8%] md:top-[22%] lg:top-[21%] left-0 z-1 w-[19.5%] md:w-[15%] lg:w-[clamp(145px,12vw,215px)]"
       >
-        <div data-parallax-inner className="w-full origin-bottom-left">
+        <div className="w-full origin-bottom-left">
           <DecorativeImage
             assetId="couple-temple-left"
             decorative
@@ -37,7 +37,7 @@ export function Couple({ config }: CoupleSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute top-[18.2%] md:top-[19%] lg:top-[18%] right-0 z-1 w-[19.5%] md:w-[15.5%] lg:w-[clamp(150px,12.5vw,225px)]"
       >
-        <div data-parallax-inner className="w-full origin-bottom-right">
+        <div className="w-full origin-bottom-right">
           <DecorativeImage
             assetId="couple-temple-right"
             decorative
@@ -53,7 +53,7 @@ export function Couple({ config }: CoupleSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute bottom-[5.2%] md:bottom-[4.5%] lg:bottom-[4%] left-0 z-4 w-[25%] md:w-[18%] lg:w-[clamp(165px,13.5vw,245px)]"
       >
-        <div data-parallax-inner className="w-full origin-bottom-left">
+        <div className="w-full origin-bottom-left">
           <DecorativeImage
             assetId="couple-bottom-left-sec"
             decorative
@@ -69,7 +69,7 @@ export function Couple({ config }: CoupleSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute top-[48.5%] md:top-[48%] lg:top-[46%] left-0 z-5 w-[13.5%] md:w-[10%] lg:w-[clamp(96px,8vw,148px)]"
       >
-        <div data-parallax-inner className="w-full origin-left">
+        <div className="w-full origin-left">
           <DecorativeImage
             assetId="couple-center-left-flower"
             decorative
@@ -84,7 +84,7 @@ export function Couple({ config }: CoupleSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute top-[57%] md:top-[55%] lg:top-[52%] right-0 z-5 w-[14.5%] md:w-[11%] lg:w-[clamp(104px,8.5vw,158px)]"
       >
-        <div data-parallax-inner className="w-full origin-right">
+        <div className="w-full origin-right">
           <DecorativeImage
             assetId="couple-center-right-flower"
             decorative
@@ -100,7 +100,7 @@ export function Couple({ config }: CoupleSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute top-[0.4%] right-[0.4%] md:right-[2%] lg:right-[max(2.5%,calc(50%-680px))] z-6 w-[22.5%] md:w-[15%] lg:w-[clamp(135px,11vw,200px)]"
       >
-        <div data-parallax-inner className="w-full origin-top">
+        <div className="w-full origin-top">
           <DecorativeImage
             assetId="couple-hanging-bell"
             decorative
@@ -116,7 +116,7 @@ export function Couple({ config }: CoupleSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute top-0 left-0 z-7 w-[39%] md:w-[27%] lg:w-[clamp(240px,20vw,360px)]"
       >
-        <div data-parallax-inner className="w-full origin-top-left">
+        <div className="w-full origin-top-left">
           <DecorativeImage
             assetId="couple-top-left-foliage-saree"
             decorative
@@ -131,7 +131,7 @@ export function Couple({ config }: CoupleSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute top-0 right-0 z-7 w-[51%] md:w-[36%] lg:w-[clamp(310px,26vw,470px)]"
       >
-        <div data-parallax-inner className="w-full origin-top-right">
+        <div className="w-full origin-top-right">
           <DecorativeImage
             assetId="couple-canopy-foliage-right"
             decorative
@@ -197,7 +197,7 @@ export function Couple({ config }: CoupleSectionProps) {
             aria-hidden="true"
             className="decorative-layer pointer-events-none mx-auto w-[23.5vw] max-w-[140px] md:w-32 -mb-[19.8vw] md:-mb-24 relative z-12"
           >
-            <div data-parallax-inner className="w-full origin-top">
+            <div className="w-full origin-top">
               <DecorativeImage
                 assetId="couple-top-divider"
                 decorative
@@ -215,7 +215,7 @@ export function Couple({ config }: CoupleSectionProps) {
               aria-hidden="true"
               className="decorative-layer pointer-events-none absolute left-1/2 -translate-x-1/2 top-[34.5vw] md:top-[250px] lg:top-[275px] z-11 w-[4.8vw] max-w-[28px] md:w-6"
             >
-              <div data-parallax-inner className="w-full origin-center">
+              <div className="w-full origin-center">
                 <DecorativeImage
                   assetId="couple-divider"
                   decorative
@@ -231,7 +231,7 @@ export function Couple({ config }: CoupleSectionProps) {
                 data-couple-layer="bride-portrait"
                 className="w-full max-w-[300px] lg:max-w-[330px]"
               >
-                <div data-parallax-inner className="w-full origin-center">
+                <div className="w-full origin-center">
                   <DecorativeImage
                     assetId="couple-thebride"
                     decorative={false}
@@ -288,7 +288,7 @@ export function Couple({ config }: CoupleSectionProps) {
                 data-couple-layer="groom-portrait"
                 className="w-full max-w-[300px] lg:max-w-[330px]"
               >
-                <div data-parallax-inner className="w-full origin-center">
+                <div className="w-full origin-center">
                   <DecorativeImage
                     assetId="couple-thegroom"
                     decorative={false}
@@ -348,10 +348,7 @@ export function Couple({ config }: CoupleSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute inset-x-0 bottom-0 z-8 flex justify-center overflow-hidden"
       >
-        <div
-          data-parallax-inner
-          className="w-full md:w-[min(100%,1440px)] origin-bottom"
-        >
+        <div className="w-full md:w-[min(100%,1440px)] origin-bottom">
           <DecorativeImage
             assetId="couple-bottom-sec"
             decorative

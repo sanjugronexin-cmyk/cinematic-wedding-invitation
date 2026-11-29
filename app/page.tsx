@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Hero } from "@/components/sections/Hero";
 import { Couple } from "@/components/sections/Couple";
 import { WeddingSchedule } from "@/components/sections/WeddingSchedule";
@@ -46,18 +45,6 @@ export default function Home() {
           closingSignature: weddingConfig.closingSignature,
         }}
       />
-
-      {process.env.NODE_ENV === "development" ? (
-        <div className="bg-cream/90 border-t border-gold/30 px-4 py-2 text-center text-xs text-maroon">
-          Development Mode —{" "}
-          <Link
-            href="/foundation-check"
-            className="underline decoration-gold underline-offset-4 font-medium"
-          >
-            Animation Foundation Diagnostic
-          </Link>
-        </div>
-      ) : null}
     </main>
   );
 }

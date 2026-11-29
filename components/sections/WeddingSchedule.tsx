@@ -41,10 +41,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute inset-x-0 bottom-[6.8%] md:bottom-[6.5%] lg:bottom-[6%] z-1 flex justify-center"
       >
-        <div
-          data-parallax-inner
-          className="w-[66%] md:w-[54%] lg:w-[clamp(460px,38vw,660px)] origin-bottom"
-        >
+        <div className="w-[66%] md:w-[54%] lg:w-[clamp(460px,38vw,660px)] origin-bottom">
           <DecorativeImage
             assetId="schedule-bg-temple"
             decorative
@@ -60,7 +57,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute top-[65.5%] md:top-[64%] lg:top-[62%] left-0 z-2 w-[22.5%] md:w-[17%] lg:w-[clamp(155px,13vw,235px)]"
       >
-        <div data-parallax-inner className="w-full origin-bottom-left">
+        <div className="w-full origin-bottom-left">
           <DecorativeImage
             assetId="schedule-tree-left"
             decorative
@@ -75,7 +72,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute top-[67.5%] md:top-[66%] lg:top-[64%] right-0 z-2 w-[24.5%] md:w-[18%] lg:w-[clamp(165px,14vw,250px)]"
       >
-        <div data-parallax-inner className="w-full origin-bottom-right">
+        <div className="w-full origin-bottom-right">
           <DecorativeImage
             assetId="schedule-tree-right"
             decorative
@@ -91,7 +88,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute top-0 left-0 z-4 w-[26.5%] md:w-[22%] lg:w-[clamp(210px,19vw,320px)]"
       >
-        <div data-parallax-inner className="w-full origin-top-left">
+        <div className="w-full origin-top-left">
           <DecorativeImage
             assetId="schedule-pillar-left"
             decorative
@@ -106,7 +103,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute top-0 right-0 z-4 w-[28.5%] md:w-[23.5%] lg:w-[clamp(225px,20.5vw,340px)]"
       >
-        <div data-parallax-inner className="w-full origin-top-right">
+        <div className="w-full origin-top-right">
           <DecorativeImage
             assetId="schedule-pillar-right"
             decorative
@@ -126,7 +123,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
           data-schedule-layer="upper-flowers"
           className="absolute top-0 left-[4.2%] md:left-[4%] lg:left-[clamp(48px,4.5vw,90px)] w-[15.2%] md:w-[11.5%] lg:w-[clamp(115px,9.5vw,168px)]"
         >
-          <div data-parallax-inner className="w-full origin-top -scale-x-100">
+          <div className="w-full origin-top -scale-x-100">
             <DecorativeImage
               assetId="schedule-hanging-lamp"
               decorative
@@ -137,7 +134,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
         </div>
 
         <div className="absolute top-0 right-[4.2%] md:right-[4%] lg:right-[clamp(48px,4.5vw,90px)] w-[15.2%] md:w-[11.5%] lg:w-[clamp(115px,9.5vw,168px)]">
-          <div data-parallax-inner className="w-full origin-top">
+          <div className="w-full origin-top">
             <DecorativeImage
               assetId="schedule-hanging-lamp"
               decorative
@@ -237,10 +234,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
                     : ""
                 }`}
               >
-                <article
-                  data-parallax-inner
-                  className="relative w-full aspect-[842/1314] flex flex-col items-center text-center"
-                >
+                <article className="relative w-full aspect-[842/1314] flex flex-col items-center text-center">
                   {/* Ornamental Gold Scalloped Frame */}
                   <div
                     aria-hidden="true"
@@ -321,7 +315,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute inset-x-0 bottom-0 z-5 flex justify-center overflow-hidden"
       >
-        <div data-parallax-inner className="w-full origin-bottom">
+        <div className="w-full origin-bottom">
           <DecorativeImage
             assetId="schedule-bottom-wall"
             decorative
@@ -337,7 +331,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
         aria-hidden="true"
         className="decorative-layer pointer-events-none absolute bottom-[3.2%] md:bottom-[5%] lg:bottom-[6%] left-[19%] md:left-1/2 md:-translate-x-1/2 z-6 w-[58%] md:w-[44%] lg:w-[clamp(360px,33vw,520px)]"
       >
-        <div data-parallax-inner className="w-full origin-bottom">
+        <div className="w-full origin-bottom">
           <DecorativeImage
             assetId="schedule-bottom-lamp"
             decorative
@@ -354,7 +348,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
         className="decorative-layer pointer-events-none absolute inset-x-0 bottom-0 z-7"
       >
         <div className="absolute bottom-0 left-0 w-[15.5%] md:w-[11.5%] lg:w-[clamp(110px,9.5vw,165px)]">
-          <div data-parallax-inner className="w-full origin-bottom-left">
+          <div className="w-full origin-bottom-left">
             <DecorativeImage
               assetId="schedule-bottom-flower-left"
               decorative
@@ -365,7 +359,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
         </div>
 
         <div className="absolute bottom-0 right-0 w-[17%] md:w-[12.5%] lg:w-[clamp(120px,10.5vw,180px)]">
-          <div data-parallax-inner className="w-full origin-bottom-right">
+          <div className="w-full origin-bottom-right">
             <DecorativeImage
               assetId="schedule-bottom-flower-right"
               decorative
