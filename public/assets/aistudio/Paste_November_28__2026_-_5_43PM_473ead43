@@ -1,8 +1,8 @@
-# PHASE 5.1 APPROVED — HERO CINEMATIC CAMERA PUSH-IN AND 2.5D PARALLAX
+# PHASE 5.1 APPROVED - HERO CINEMATIC CAMERA PUSH-IN AND 2.5D PARALLAX
 
 Phase 4 static visual reconstruction is approved and complete across all six sections.
 
-We are now entering Phase 5 — Cinematic Animation Implementation.
+We are now entering Phase 5 - Cinematic Animation Implementation.
 
 This is the most important creative and technical phase of the project.
 
@@ -10,7 +10,7 @@ The complete 52-point Master Development Specification, Approved Animation Bluep
 
 ## 1. Primary objective
 
-Implement the cinematic animation experience for Section 01 — Hero: A Sacred Union.
+Implement the cinematic animation experience for Section 01 - Hero: A Sacred Union.
 
 Transform the existing static Hero composition into an immersive layered 2.5D temple entrance experience.
 
@@ -165,9 +165,9 @@ The animation must never compromise the readability of the wedding invitation.
 
 Implement two independent animation systems within the Hero:
 
-SYSTEM A — Initial opening reveal.
+SYSTEM A - Initial opening reveal.
 
-SYSTEM B — Scroll-driven cinematic camera push-in.
+SYSTEM B - Scroll-driven cinematic camera push-in.
 
 The initial reveal must run naturally when the page opens.
 
@@ -179,7 +179,7 @@ Avoid conflicting transforms between opening reveals and scroll-linked movement.
 
 Use separate nested animation wrappers when necessary.
 
-## 8. System A — Initial cinematic opening
+## 8. System A - Initial cinematic opening
 
 Create a refined initial opening sequence.
 
@@ -270,7 +270,7 @@ Handle initial page restoration at a nonzero scroll position.
 
 If the page loads while the visitor is already beyond the Hero, skip or settle unnecessary opening animations.
 
-## 12. System B — Scroll-driven cinematic camera push-in
+## 12. System B - Scroll-driven cinematic camera push-in
 
 Implement a coordinated GSAP ScrollTrigger timeline for the Hero's layered environmental movement.
 
@@ -314,7 +314,7 @@ Avoid spending most of the animation range on artwork that has already left the 
 
 Do not use artificial scroll spacer sections on mobile.
 
-## 14. Mobile scrolling — mandatory
+## 14. Mobile scrolling - mandatory
 
 Do not pin the Hero on mobile.
 
@@ -362,16 +362,16 @@ Mobile remains the primary design target.
 
 Organize the Hero into coordinated visual planes.
 
-PLANE 01 — Distant environment:
+PLANE 01 - Distant environment:
 
 - bg-temple.png
 
-PLANE 02 — Middle environment:
+PLANE 02 - Middle environment:
 
 - leaf-left.png
 - leaf-right.png
 
-PLANE 03 — Architectural framing:
+PLANE 03 - Architectural framing:
 
 - arch.png
 - flower-left.png
@@ -379,17 +379,17 @@ PLANE 03 — Architectural framing:
 - lamp-left.png
 - lamp-right.png
 
-PLANE 04 — Sacred foreground:
+PLANE 04 - Sacred foreground:
 
 - kalasham.png
 - kalash-floor.png
 
-PLANE 05 — Lower decorative framing:
+PLANE 05 - Lower decorative framing:
 
 - bottom-dec-left.png
 - bottom-dec-right.png
 
-PLANE 06 — Editorial typography and ornaments:
+PLANE 06 - Editorial typography and ornaments:
 
 - top-flower.png
 - dec-center-line.png
@@ -569,7 +569,7 @@ Maintain:
 
 Do not introduce independent continuous leaf floating.
 
-## 23. Sacred kalasham — primary foreground focal point
+## 23. Sacred kalasham - primary foreground focal point
 
 The sacred kalasham is the Hero's primary foreground focal point.
 
@@ -592,7 +592,7 @@ Maintain a stable visual focal point.
 
 Avoid excessive zoom that crops important ceremonial details.
 
-## 24. Kalasham and stone floor contact — critical
+## 24. Kalasham and stone floor contact - critical
 
 The kalasham must remain visually grounded on kalash-floor.png throughout the entire animation.
 
@@ -715,7 +715,7 @@ Do not add a long scrub delay merely to make the animation appear smoother.
 
 Use ease: none for scroll-linked timeline segments unless a specific coordinated cinematic progression requires otherwise.
 
-## 30. Fast-scroll handling — mandatory
+## 30. Fast-scroll handling - mandatory
 
 The Hero must remain stable during rapid scrolling.
 
@@ -1077,7 +1077,7 @@ Return a detailed PHASE 5.1 HERO CINEMATIC ANIMATION COMPLETION REPORT containin
 28. ESLint validation.
 29. Production build results.
 30. Known limitations.
-31. Readiness for Phase 5.2 — Royal Couple Portrait Unveiling.
+31. Readiness for Phase 5.2 - Royal Couple Portrait Unveiling.
 
 Do not request mandatory screenshots from the project owner.
 

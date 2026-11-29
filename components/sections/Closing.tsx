@@ -84,7 +84,7 @@ export function Closing({ config }: ClosingSectionProps) {
           "linear-gradient(180deg, #FBE5CA 0%, #FADCB3 8%, #FBE0BD 18%, #FBE5C9 30%, #FCEAD6 42%, #FCEEE1 54%, #FCE9D6 65%, #F7C688 78%, #FAD5A3 90%, #FBE5CA 100%)",
       }}
     >
-      {/* Z2 — Atmospheric Faded Side Trees (Far Horizon Parallax Plane) */}
+      {/* Z2 - Atmospheric Faded Side Trees (Far Horizon Parallax Plane) */}
       <motion.div
         data-closing-layer="tree-left"
         aria-hidden="true"
@@ -125,7 +125,7 @@ export function Closing({ config }: ClosingSectionProps) {
         </motion.div>
       </motion.div>
 
-      {/* Z5 — Upper-Left Maroon Zari Silk Drape & Upper-Right Flowering Branch */}
+      {/* Z5 - Upper-Left Maroon Zari Silk Drape & Upper-Right Flowering Branch */}
       <motion.div
         data-closing-layer="top-left-silk"
         aria-hidden="true"
@@ -162,7 +162,7 @@ export function Closing({ config }: ClosingSectionProps) {
         </motion.div>
       </motion.div>
 
-      {/* Z10 — Central Heading, Thank-You Message, Dividers & With Love Signature */}
+      {/* Z10 - Central Heading, Thank-You Message, Dividers & With Love Signature */}
       <motion.div
         style={{ y: contentY }}
         className="relative z-10 mx-auto flex w-full max-w-[820px] flex-col items-center text-center pt-[7.5vw] md:pt-14 lg:pt-16 px-5 will-change-transform"
@@ -264,7 +264,7 @@ export function Closing({ config }: ClosingSectionProps) {
         </motion.div>
       </motion.div>
 
-      {/* Z4 — Unified Ceremonial Elephants, Temple Gopuram, Brass Lamps & Reflective Pond (Foreground Parallax Plane) */}
+      {/* Z4 - Unified Ceremonial Elephants, Temple Gopuram, Brass Lamps & Reflective Pond (Foreground Parallax Plane) */}
       <div
         data-closing-layer="elephant-temple"
         className="relative z-4 mt-[-3.5vw] md:mt-[-28px] w-full flex justify-center overflow-x-clip"

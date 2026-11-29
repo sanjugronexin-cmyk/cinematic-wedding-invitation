@@ -5,9 +5,11 @@ import { Gallery } from "@/components/sections/Gallery";
 import { CountdownVenue } from "@/components/sections/CountdownVenue";
 import { Closing } from "@/components/sections/Closing";
 import { weddingConfig } from "@/lib/wedding-config";
+import { InvitationEntry } from "@/components/invitation/InvitationEntry";
 
 export default function Home() {
   return (
+    <InvitationEntry>
     <main className="w-full flex-1">
       <Hero
         config={{
@@ -46,5 +48,6 @@ export default function Home() {
         }}
       />
     </main>
+    </InvitationEntry>
   );
 }

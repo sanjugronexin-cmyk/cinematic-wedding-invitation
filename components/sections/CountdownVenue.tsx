@@ -24,7 +24,7 @@ export function CountdownVenue({ config }: CountdownVenueSectionProps) {
           "linear-gradient(180deg, #FBE5CA 0%, #FADBB3 6%, #FCE9D1 18%, #FBE4C8 30%, #FCECDC 48%, #FFF1DC 64%, #FBE0BD 88%, #FBE5CA 100%)",
       }}
     >
-      {/* Z3 — Right-Center Faded Leafy Branch */}
+      {/* Z3 - Right-Center Faded Leafy Branch */}
       <div
         data-countdown-layer="right-center-leaf"
         aria-hidden="true"
@@ -38,7 +38,7 @@ export function CountdownVenue({ config }: CountdownVenueSectionProps) {
         />
       </div>
 
-      {/* Z4 — Lower Corner Stemmed & Supporting Florals */}
+      {/* Z4 - Lower Corner Stemmed & Supporting Florals */}
       <div
         data-countdown-layer="bottom-left-floral-2"
         aria-hidden="true"
@@ -65,7 +65,7 @@ export function CountdownVenue({ config }: CountdownVenueSectionProps) {
         />
       </div>
 
-      {/* Z5 — Upper Hanging Floral Garlands & Lower-Left Ground Lotus Cluster */}
+      {/* Z5 - Upper Hanging Floral Garlands & Lower-Left Ground Lotus Cluster */}
       <div
         data-countdown-layer="top-left-floral"
         aria-hidden="true"
@@ -105,7 +105,7 @@ export function CountdownVenue({ config }: CountdownVenueSectionProps) {
         />
       </div>
 
-      {/* Z6 — Lower-Right Maroon & Gold Brocade Silk Drape */}
+      {/* Z6 - Lower-Right Maroon & Gold Brocade Silk Drape */}
       <div
         data-countdown-layer="bottom-right-silk"
         aria-hidden="true"
@@ -119,7 +119,7 @@ export function CountdownVenue({ config }: CountdownVenueSectionProps) {
         />
       </div>
 
-      {/* Z10 — Central Countdown & Venue Editorial Composition */}
+      {/* Z10 - Central Countdown & Venue Editorial Composition */}
       <div className="relative z-10 mx-auto flex w-full max-w-[920px] flex-col items-center text-center pt-[5.2vw] md:pt-12 lg:pt-14 pb-[21vw] md:pb-[clamp(140px,16vw,220px)]">
         {/* Lotus, "Countdown", "TO OUR WEDDING", Divider */}
         <motion.div

@@ -87,7 +87,7 @@ export function Gallery({ config }: GallerySectionProps) {
           "linear-gradient(180deg, #FBE5CA 0%, #FADCB3 6%, #FBE0BE 18%, #FBE6CC 38%, #FCEEE1 56%, #FBE3C6 82%, #FBE5CA 100%)",
       }}
     >
-      {/* Z2 — Atmospheric Faded Temple Scenery (Bottom-Left behind lower silk) */}
+      {/* Z2 - Atmospheric Faded Temple Scenery (Bottom-Left behind lower silk) */}
       <div
         data-gallery-layer="background-temple"
         aria-hidden="true"
@@ -101,7 +101,7 @@ export function Gallery({ config }: GallerySectionProps) {
         />
       </div>
 
-      {/* Z3 — Soft Atmospheric Upper Foliage */}
+      {/* Z3 - Soft Atmospheric Upper Foliage */}
       <div
         data-gallery-layer="top-left-leaf"
         aria-hidden="true"
@@ -128,7 +128,7 @@ export function Gallery({ config }: GallerySectionProps) {
         />
       </div>
 
-      {/* Z4 — Lower-Right Lotus & Foliage Accent (rises behind lower-right frame & lower silk) */}
+      {/* Z4 - Lower-Right Lotus & Foliage Accent (rises behind lower-right frame & lower silk) */}
       <div
         data-gallery-layer="bottom-flower"
         aria-hidden="true"
@@ -142,7 +142,7 @@ export function Gallery({ config }: GallerySectionProps) {
         />
       </div>
 
-      {/* Z5 — Upper-Left Maroon & Gold Silk Drape with Lotus Foliage */}
+      {/* Z5 - Upper-Left Maroon & Gold Silk Drape with Lotus Foliage */}
       <div
         data-gallery-layer="top-left-silk"
         aria-hidden="true"
@@ -156,7 +156,7 @@ export function Gallery({ config }: GallerySectionProps) {
         />
       </div>
 
-      {/* Z10 — Editorial Heading, Asymmetric 6-Photo Stage & Lower Divider */}
+      {/* Z10 - Editorial Heading, Asymmetric 6-Photo Stage & Lower Divider */}
       <div className="relative z-10 mx-auto flex w-full max-w-[920px] flex-col items-center text-center pt-[4.2vw] md:pt-12 lg:pt-14 pb-[19vw] md:pb-[clamp(165px,18.5vw,330px)]">
         {/* Lotus, Eyebrow, Divider & Script Heading */}
         <motion.div
@@ -260,7 +260,7 @@ export function Gallery({ config }: GallerySectionProps) {
         </motion.div>
       </div>
 
-      {/* Z6 — Lower Edge-to-Edge Maroon Silk Drape */}
+      {/* Z6 - Lower Edge-to-Edge Maroon Silk Drape */}
       <div
         data-gallery-layer="bottom-silk"
         aria-hidden="true"

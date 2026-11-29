@@ -28,7 +28,7 @@ export function Couple({ config }: CoupleSectionProps) {
           "linear-gradient(180deg, #FBE5CA 0%, #FBE0BE 14%, #FBE6CC 32%, #FCEEE1 52%, #FBE3C6 82%, #FBE5CA 100%)",
       }}
     >
-      {/* Z1 — Distant Watercolor Temple Scenery (Left Gopuram & Right Palms Pavilion) */}
+      {/* Z1 - Distant Watercolor Temple Scenery (Left Gopuram & Right Palms Pavilion) */}
       <div
         data-couple-layer="temple-left"
         aria-hidden="true"
@@ -59,7 +59,7 @@ export function Couple({ config }: CoupleSectionProps) {
         </div>
       </div>
 
-      {/* Z4 — Lower-Left Soft Misty Floral Cluster (tucked behind stone ledge) */}
+      {/* Z4 - Lower-Left Soft Misty Floral Cluster (tucked behind stone ledge) */}
       <div
         data-couple-layer="bottom-left-flower"
         aria-hidden="true"
@@ -75,7 +75,7 @@ export function Couple({ config }: CoupleSectionProps) {
         </div>
       </div>
 
-      {/* Z5 — Mid-Section Side Pink Lotus Botanicals */}
+      {/* Z5 - Mid-Section Side Pink Lotus Botanicals */}
       <div
         data-couple-layer="center-left-flower"
         aria-hidden="true"
@@ -106,7 +106,7 @@ export function Couple({ config }: CoupleSectionProps) {
         </div>
       </div>
 
-      {/* Z6 — Hanging Lit Brass Temple Bells (Top-Right) */}
+      {/* Z6 - Hanging Lit Brass Temple Bells (Top-Right) */}
       <div
         data-couple-layer="hanging-bells"
         aria-hidden="true"
@@ -122,7 +122,7 @@ export function Couple({ config }: CoupleSectionProps) {
         </div>
       </div>
 
-      {/* Z7 — Top Silk Drape & Canopy Foliage */}
+      {/* Z7 - Top Silk Drape & Canopy Foliage */}
       <div
         data-couple-layer="top-left-silk"
         aria-hidden="true"
@@ -153,7 +153,7 @@ export function Couple({ config }: CoupleSectionProps) {
         </div>
       </div>
 
-      {/* Z10 — Central Editorial Header, Side-by-Side Portraits & Parent Introductions */}
+      {/* Z10 - Central Editorial Header, Side-by-Side Portraits & Parent Introductions */}
       <div className="relative z-10 mx-auto flex w-full max-w-[920px] flex-col items-center text-center pt-[8vw] md:pt-14 lg:pt-16 pb-[37.5vw] md:pb-[clamp(290px,36vw,420px)] lg:pb-[clamp(360px,36vw,500px)]">
         {/* Top Lotus, Eyebrow, Common Divider & Section Script Title */}
         <motion.div
@@ -249,7 +249,7 @@ export function Couple({ config }: CoupleSectionProps) {
               </div>
             </motion.div>
 
-            {/* LEFT COLUMN — THE BRIDE (reveals gently from the left) */}
+            {/* LEFT COLUMN - THE BRIDE (reveals gently from the left) */}
             <article className="flex flex-col items-center text-center min-w-0">
               <motion.div
                 data-couple-layer="bride-portrait"
@@ -314,7 +314,7 @@ export function Couple({ config }: CoupleSectionProps) {
               </motion.div>
             </article>
 
-            {/* RIGHT COLUMN — THE GROOM (reveals gently from the right) */}
+            {/* RIGHT COLUMN - THE GROOM (reveals gently from the right) */}
             <article className="flex flex-col items-center text-center min-w-0">
               <motion.div
                 data-couple-layer="groom-portrait"
@@ -382,7 +382,7 @@ export function Couple({ config }: CoupleSectionProps) {
         </div>
       </div>
 
-      {/* Z8 — Unified Bottom Foreground Composition (Stone Ledge, Brass Lamp, Lotus Uruli & Maroon Silk Drape) */}
+      {/* Z8 - Unified Bottom Foreground Composition (Stone Ledge, Brass Lamp, Lotus Uruli & Maroon Silk Drape) */}
       <div
         data-couple-layer="foreground"
         aria-hidden="true"

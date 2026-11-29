@@ -1,6 +1,6 @@
-# PHASE 4.6 APPROVED — CLOSING SECTION AND WEDDING DATE CONFIGURATION
+# PHASE 4.6 APPROVED - CLOSING SECTION AND WEDDING DATE CONFIGURATION
 
-Proceed with Section 06 — Closing, the final section of Phase 4 static visual reconstruction.
+Proceed with Section 06 - Closing, the final section of Phase 4 static visual reconstruction.
 
 The project owner has also confirmed the actual wedding date as 31 December 2026.
 
@@ -97,7 +97,7 @@ Do not modify unrelated sections.
 
 ## 4. Closing section primary objective
 
-Reconstruct Section 06 — Closing with exceptional visual fidelity to:
+Reconstruct Section 06 - Closing with exceptional visual fidelity to:
 
 references/section-6.png
 
@@ -420,7 +420,7 @@ Maintain:
 
 Do not replace the artwork with generic CSS horizontal lines.
 
-## 17. With Love signature — important asset constraint
+## 17. With Love signature - important asset constraint
 
 Use:
 
@@ -477,7 +477,7 @@ Keep the trees independently addressable for future minimal environmental parall
 
 Do not implement parallax during Phase 4.6.
 
-## 19. Final elephant and temple composition — highest visual priority
+## 19. Final elephant and temple composition - highest visual priority
 
 Use:
 
@@ -624,7 +624,7 @@ Maintain a cohesive visual journey from the upper silk drape to the final temple
 
 Prioritize:
 
-- 390 × 844 — Primary mobile target.
+- 390 × 844 - Primary mobile target.
 - 375 × 812.
 - 393 × 852.
 - 430 × 932.
@@ -683,7 +683,7 @@ Do not introduce:
 
 The unified elephant and temple artwork must retain its visual integrity.
 
-## 26. Future animation sequence — Phase 5.6
+## 26. Future animation sequence - Phase 5.6
 
 Prepare independent targets for the following future animation sequence:
 
@@ -857,17 +857,17 @@ Preserve reduced-motion accessibility.
 
 Update the existing main page composition so all six completed sections appear in the correct order:
 
-01 — Hero: A Sacred Union.
+01 - Hero: A Sacred Union.
 
-02 — Meet Our Couple.
+02 - Meet Our Couple.
 
-03 — Wedding Schedule.
+03 - Wedding Schedule.
 
-04 — Gallery.
+04 - Gallery.
 
-05 — Countdown and Venue.
+05 - Countdown and Venue.
 
-06 — Closing: Your Presence Matters to Us.
+06 - Closing: Your Presence Matters to Us.
 
 Remove any remaining placeholder section shells from the production page.
 
@@ -983,7 +983,7 @@ Return a concise PHASE 4.6 CLOSING AND PHASE 4 COMPLETION REPORT containing:
 22. Production build results.
 23. All six sections' implementation status.
 24. Known limitations.
-25. Readiness for Phase 5 — Cinematic Animation Implementation.
+25. Readiness for Phase 5 - Cinematic Animation Implementation.
 
 Do not request mandatory screenshots from the project owner.
 

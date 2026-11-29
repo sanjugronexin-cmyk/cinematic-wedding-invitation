@@ -62,7 +62,7 @@ export function Hero({ config }: HeroSectionProps) {
           "linear-gradient(180deg, #FBDFBC 0%, #FBE4C7 22%, #FCEAD7 44%, #FCEDDF 62%, #FBE5CA 100%)",
       }}
     >
-      {/* Z1 — Distant Temple Background (center lower horizon) */}
+      {/* Z1 - Distant Temple Background (center lower horizon) */}
       <motion.div
         data-hero-layer="bg-temple"
         aria-hidden="true"
@@ -80,7 +80,7 @@ export function Hero({ config }: HeroSectionProps) {
         </div>
       </motion.div>
 
-      {/* Z2 — Golden Temple Arch Framing */}
+      {/* Z2 - Golden Temple Arch Framing */}
       <motion.div
         data-hero-layer="arch"
         aria-hidden="true"
@@ -98,7 +98,7 @@ export function Hero({ config }: HeroSectionProps) {
         </div>
       </motion.div>
 
-      {/* Z3 — Hanging Brass Lamps (inward of pillars, extending cleanly below garlands) */}
+      {/* Z3 - Hanging Brass Lamps (inward of pillars, extending cleanly below garlands) */}
       <motion.div
         data-hero-layer="lamp-left"
         aria-hidden="true"
@@ -139,7 +139,7 @@ export function Hero({ config }: HeroSectionProps) {
         </motion.div>
       </motion.div>
 
-      {/* Z4 — Hanging Floral Garlands */}
+      {/* Z4 - Hanging Floral Garlands */}
       <motion.div
         data-hero-layer="flower-left"
         aria-hidden="true"
@@ -180,7 +180,7 @@ export function Hero({ config }: HeroSectionProps) {
         </motion.div>
       </motion.div>
 
-      {/* Z10 — Central Typography & Sacred Ornaments */}
+      {/* Z10 - Central Typography & Sacred Ornaments */}
       <motion.div
         data-hero-layer="typography"
         style={{ y: typographyY }}
@@ -257,7 +257,7 @@ export function Hero({ config }: HeroSectionProps) {
         </motion.div>
       </motion.div>
 
-      {/* Z5 — Stone Ground Plane (anchored at hero bottom, preserving top stone ledge & embossed lotus) */}
+      {/* Z5 - Stone Ground Plane (anchored at hero bottom, preserving top stone ledge & embossed lotus) */}
       <div
         data-hero-layer="kalash-floor"
         aria-hidden="true"
@@ -274,7 +274,7 @@ export function Hero({ config }: HeroSectionProps) {
         </div>
       </div>
 
-      {/* Z6 — Foreground Banana Leaves (mid-scene height, concealing pillar bases & framing temple) */}
+      {/* Z6 - Foreground Banana Leaves (mid-scene height, concealing pillar bases & framing temple) */}
       <motion.div
         data-hero-layer="leaf-left"
         aria-hidden="true"
@@ -315,7 +315,7 @@ export function Hero({ config }: HeroSectionProps) {
         </motion.div>
       </motion.div>
 
-      {/* Z7 — Sacred Kalasham Unified Foreground Composition (grounded on floor ledge) */}
+      {/* Z7 - Sacred Kalasham Unified Foreground Composition (grounded on floor ledge) */}
       <motion.div
         data-hero-layer="kalasham"
         style={{ y: kalashamY }}
@@ -332,7 +332,7 @@ export function Hero({ config }: HeroSectionProps) {
         </div>
       </motion.div>
 
-      {/* Z8 — Lower Corner Floral Garlands Transitioning to Couple Section */}
+      {/* Z8 - Lower Corner Floral Garlands Transitioning to Couple Section */}
       <div
         data-hero-layer="bottom-dec-left"
         aria-hidden="true"

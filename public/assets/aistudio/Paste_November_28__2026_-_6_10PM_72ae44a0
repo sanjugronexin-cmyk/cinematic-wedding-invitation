@@ -1,4 +1,4 @@
-# CRITICAL TECHNICAL ARCHITECTURE OVERRIDE — MIGRATE FROM GSAP TO MOTION FOR REACT
+# CRITICAL TECHNICAL ARCHITECTURE OVERRIDE - MIGRATE FROM GSAP TO MOTION FOR REACT
 
 The project owner has decided to replace GSAP and ScrollTrigger with Motion for React (formerly Framer Motion).
 
@@ -10,7 +10,7 @@ This instruction overrides all previous GSAP-specific technical implementation r
 
 All non-GSAP creative, visual, responsive, performance and functional requirements remain unchanged.
 
-Implement Phase 5.1.3 — Motion for React Migration and Hero Cinematic Animation.
+Implement Phase 5.1.3 - Motion for React Migration and Hero Cinematic Animation.
 
 ## 1. Updated technology stack
 
@@ -90,17 +90,17 @@ All six sections are already implemented.
 
 Preserve:
 
-01 — Hero: A Sacred Union.
+01 - Hero: A Sacred Union.
 
-02 — Meet Our Couple.
+02 - Meet Our Couple.
 
-03 — Wedding Schedule.
+03 - Wedding Schedule.
 
-04 — Gallery.
+04 - Gallery.
 
-05 — Countdown and Venue.
+05 - Countdown and Venue.
 
-06 — Closing.
+06 - Closing.
 
 Do not rebuild the static compositions.
 
@@ -248,13 +248,13 @@ The temple must visibly move and scale during scrolling.
 
 Establish these stages:
 
-Stage A — React hydration.
+Stage A - React hydration.
 
-Stage B — Motion opening animation.
+Stage B - Motion opening animation.
 
-Stage C — Motion scroll-linked animation.
+Stage C - Motion scroll-linked animation.
 
-Stage D — Complete Hero cinematic animation.
+Stage D - Complete Hero cinematic animation.
 
 If browser testing is available, verify each stage directly.
 
@@ -400,7 +400,7 @@ Preserve original artwork proportions and visual relationships.
 
 Do not generate replacement artwork.
 
-## 15. System A — Opening animation
+## 15. System A - Opening animation
 
 Use Motion initial, animate, transition and variants.
 
@@ -493,7 +493,7 @@ Use Motion animation controls or an appropriate declarative state strategy.
 
 Avoid per-frame React state updates.
 
-## 18. System B — Scroll-driven cinematic animation
+## 18. System B - Scroll-driven cinematic animation
 
 Use:
 
@@ -526,16 +526,16 @@ Do not hijack native scrolling.
 
 Preserve the approved depth model.
 
-Plane 01 — Distant environment:
+Plane 01 - Distant environment:
 
 - Background temple.
 
-Plane 02 — Middle environment:
+Plane 02 - Middle environment:
 
 - Left banana leaves.
 - Right banana leaves.
 
-Plane 03 — Architectural framing:
+Plane 03 - Architectural framing:
 
 - Golden arch.
 - Left flowers.
@@ -543,17 +543,17 @@ Plane 03 — Architectural framing:
 - Left lamp.
 - Right lamp.
 
-Plane 04 — Sacred foreground:
+Plane 04 - Sacred foreground:
 
 - Stone floor.
 - Kalasham.
 
-Plane 05 — Lower decorative framing:
+Plane 05 - Lower decorative framing:
 
 - Left bottom ornament.
 - Right bottom ornament.
 
-Plane 06 — Editorial content:
+Plane 06 - Editorial content:
 
 - Lotus ornament.
 - Supporting heading.
@@ -876,7 +876,7 @@ Do not implement them during Phase 5.1.3.
 
 Prepare the Motion architecture to support them later.
 
-### Phase 5.2 — Royal Couple Portrait Unveiling
+### Phase 5.2 - Royal Couple Portrait Unveiling
 
 Use:
 
@@ -888,7 +888,7 @@ Use:
 
 Preserve the royal side-by-side portrait composition.
 
-### Phase 5.3 — Wedding Schedule
+### Phase 5.3 - Wedding Schedule
 
 Use:
 
@@ -899,7 +899,7 @@ Use:
 
 Preserve the existing three-card arrangement.
 
-### Phase 5.4 — Gallery
+### Phase 5.4 - Gallery
 
 Use:
 
@@ -912,7 +912,7 @@ No continuous floating.
 
 No gallery parallax.
 
-### Phase 5.5 — Countdown and Venue
+### Phase 5.5 - Countdown and Venue
 
 Use:
 
@@ -926,7 +926,7 @@ No continuous movement.
 
 No unnecessary countdown number animations.
 
-### Phase 5.6 — Closing
+### Phase 5.6 - Closing
 
 Use:
 
@@ -940,7 +940,7 @@ No water animation.
 
 No floating elephants.
 
-### Phase 5.7 — Section transitions
+### Phase 5.7 - Section transitions
 
 Use:
 
@@ -1045,7 +1045,7 @@ Successful compilation alone is not sufficient.
 
 Return:
 
-PHASE 5.1.3 — MOTION MIGRATION AND HERO CINEMATIC ANIMATION REPORT
+PHASE 5.1.3 - MOTION MIGRATION AND HERO CINEMATIC ANIMATION REPORT
 
 Include:
 

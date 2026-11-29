@@ -1,6 +1,6 @@
-# PHASE 4.5 APPROVED — COUNTDOWN AND VENUE RECONSTRUCTION
+# PHASE 4.5 APPROVED - COUNTDOWN AND VENUE RECONSTRUCTION
 
-Proceed with Section 05 — Countdown and Venue.
+Proceed with Section 05 - Countdown and Venue.
 
 Before beginning, confirm that Phase 4.4 has been completed successfully and that TypeScript, ESLint and production build validations have passed.
 
@@ -8,7 +8,7 @@ The complete 52-point Master Development Specification, Approved Animation Bluep
 
 ## 1. Primary objective
 
-Reconstruct Section 05 — Countdown and Venue with exceptional visual fidelity to:
+Reconstruct Section 05 - Countdown and Venue with exceptional visual fidelity to:
 
 references/section-5.png
 
@@ -275,7 +275,7 @@ Prevent clipping of MonteCarlo calligraphic swashes.
 
 Do not introduce unapproved supporting text.
 
-## 11. Countdown frames — highest visual priority
+## 11. Countdown frames - highest visual priority
 
 Use:
 
@@ -338,7 +338,7 @@ Do not treat these values as a real countdown.
 
 Do not invent a wedding date to reproduce these numbers.
 
-## 13. Mobile countdown arrangement — critical requirement
+## 13. Mobile countdown arrangement - critical requirement
 
 Preserve the original four-column countdown arrangement on mobile.
 
@@ -478,7 +478,7 @@ This prevents cumulative timer drift when the browser throttles background tabs 
 
 Support the following states.
 
-### State A — Wedding date not configured
+### State A - Wedding date not configured
 
 Display the reference demonstration values:
 
@@ -492,13 +492,13 @@ For production, do not present these demonstration values as real wedding inform
 
 If the wedding date remains unconfigured, preserve the ornamental frames using a neutral placeholder and display an appropriate message indicating that the wedding date will be announced.
 
-### State B — Valid future wedding date
+### State B - Valid future wedding date
 
 Display the actual remaining duration.
 
 Update the countdown approximately once per second.
 
-### State C — Wedding date reached or passed
+### State C - Wedding date reached or passed
 
 Stop the countdown at:
 
@@ -510,7 +510,7 @@ Do not restart the countdown automatically.
 
 Preserve the ornamental composition.
 
-### State D — Invalid date configuration
+### State D - Invalid date configuration
 
 Handle invalid timestamps gracefully.
 
@@ -890,7 +890,7 @@ Maintain a cohesive composition from the upper floral decorations to the lower s
 
 Prioritize:
 
-- 390 × 844 — Primary mobile target.
+- 390 × 844 - Primary mobile target.
 - 375 × 812.
 - 393 × 852.
 - 430 × 932.
@@ -917,7 +917,7 @@ Detailed desktop art direction remains deferred until Phase 6.
 
 Do not compromise mobile composition to improve desktop appearance.
 
-## 34. Approved animation direction — mandatory
+## 34. Approved animation direction - mandatory
 
 Preserve Approved Animation Blueprint V2.
 
@@ -941,7 +941,7 @@ Once the countdown frames and venue information have revealed, they must remain 
 
 Any separately approved section-boundary transition must not move the functional countdown or venue content.
 
-## 35. Future animation sequence — Phase 5.5
+## 35. Future animation sequence - Phase 5.5
 
 Prepare independent animation targets for the following sequence:
 

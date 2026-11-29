@@ -1,4 +1,4 @@
-# MASTER DEVELOPMENT PROMPT — CINEMATIC SOUTH INDIAN WEDDING INVITATION
+# MASTER DEVELOPMENT PROMPT - CINEMATIC SOUTH INDIAN WEDDING INVITATION
 
 ## 1. Your role
 
@@ -16,9 +16,9 @@ The final result should demonstrate premium creative development quality compara
 
 Use the following websites as references for motion quality, depth, storytelling and interaction:
 
-- Ram Mandir — https://rammandir.framer.website/
-- The Boat — https://www.sbs.com.au/theboat/
-- Lusion — https://lusion.co/
+- Ram Mandir - https://rammandir.framer.website/
+- The Boat - https://www.sbs.com.au/theboat/
+- Lusion - https://lusion.co/
 
 Take inspiration from Ram Mandir for layered architectural parallax, foreground and background separation, cinematic camera movement and traditional visual storytelling.
 
@@ -147,9 +147,9 @@ The website must feel like a continuous illustrated wedding invitation rather th
 
 Use the following fonts:
 
-- Lora — primary heading and serif heading typography.
-- MonteCarlo — decorative secondary headings and large calligraphic section titles.
-- Libre Baskerville — body text, dates, timings, descriptions and supporting information.
+- Lora - primary heading and serif heading typography.
+- MonteCarlo - decorative secondary headings and large calligraphic section titles.
+- Libre Baskerville - body text, dates, timings, descriptions and supporting information.
 
 Load fonts efficiently using next/font where supported.
 
@@ -369,16 +369,16 @@ Construct each cinematic scene using independent depth layers.
 Suggested hierarchy:
 
 ```text
-Z0  — Continuous background
-Z1  — Distant environmental artwork
-Z2  — Background trees and architecture
-Z3  — Ground planes and platforms
-Z4  — Primary scene artwork
-Z5  — Midground decorations
-Z6  — Foreground foliage and architecture
-Z7  — Hanging flowers and lamps
-Z8  — Silk and near-camera decorations
-Z10 — Readable typography and functional content
+Z0  - Continuous background
+Z1  - Distant environmental artwork
+Z2  - Background trees and architecture
+Z3  - Ground planes and platforms
+Z4  - Primary scene artwork
+Z5  - Midground decorations
+Z6  - Foreground foliage and architecture
+Z7  - Hanging flowers and lamps
+Z8  - Silk and near-camera decorations
+Z10 - Readable typography and functional content
 ```
 
 Adjust stacking contexts locally according to the actual screenshots.
@@ -397,7 +397,7 @@ All parallax distances below are initial desktop tuning values. Scale and clamp 
 
 ---
 
-# SECTION 01 — A SACRED UNION
+# SECTION 01 - A SACRED UNION
 
 ## 12. Hero creative direction
 
@@ -538,7 +538,7 @@ On mobile, prefer a naturally scrolling hero with reduced parallax.
 
 ---
 
-# SECTION 02 — MEET OUR COUPLE
+# SECTION 02 - MEET OUR COUPLE
 
 ## 17. Couple creative direction
 
@@ -653,7 +653,7 @@ Do not pin this section.
 
 ---
 
-# SECTION 03 — WEDDING SCHEDULE
+# SECTION 03 - WEDDING SCHEDULE
 
 ## 21. Schedule creative direction
 
@@ -778,7 +778,7 @@ On mobile, prioritize readable ceremony names, dates and timings. Preserve the t
 
 ---
 
-# SECTION 04 — GALLERY
+# SECTION 04 - GALLERY
 
 ## 25. Gallery creative direction
 
@@ -890,7 +890,7 @@ The approved silk transition at the bottom may have subtle independent movement,
 
 ---
 
-# SECTION 05 — COUNTDOWN & VENUE
+# SECTION 05 - COUNTDOWN & VENUE
 
 ## 29. Countdown creative direction
 
@@ -1043,7 +1043,7 @@ No pinning.
 
 ---
 
-# SECTION 06 — YOUR PRESENCE MATTERS TO US
+# SECTION 06 - YOUR PRESENCE MATTERS TO US
 
 ## 35. Closing creative direction
 
@@ -1167,7 +1167,7 @@ Do not stretch these portrait compositions horizontally to fill desktop screens.
 
 Recompose the individual assets responsively.
 
-## Desktop — 1024px and above
+## Desktop - 1024px and above
 
 Create a full-width immersive cinematic website.
 
@@ -1185,7 +1185,7 @@ Desktop must not look like a narrow mobile invitation placed inside a wide brows
 
 Do not simply scale a portrait section to 1920px width, creating unnecessarily tall scenes.
 
-## Tablet — 768px to 1023px
+## Tablet - 768px to 1023px
 
 Maintain a balanced composition between desktop and mobile.
 
@@ -1197,7 +1197,7 @@ Keep portraits and ceremony cards side by side where readable.
 
 Use input capability detection to distinguish touch interaction from mouse-wheel interaction.
 
-## Mobile — below 768px
+## Mobile - below 768px
 
 Maintain the closest visual relationship to the supplied portrait screenshots.
 
@@ -1558,7 +1558,7 @@ Updating wedding information must not require editing animation components.
 
 Implement the project in the following order.
 
-### Phase 1 — Foundation
+### Phase 1 - Foundation
 
 - Inspect supplied files.
 - Verify all 87 asset paths.
@@ -1571,7 +1571,7 @@ Implement the project in the following order.
 - Create reusable animation components.
 - Establish responsive layout conventions.
 
-### Phase 2 — Static visual reconstruction
+### Phase 2 - Static visual reconstruction
 
 Recreate all six sections using the supplied artwork before introducing complex animations.
 
@@ -1581,7 +1581,7 @@ Ensure desktop, tablet and mobile layouts are complete.
 
 Do not use animation to conceal inaccurate positioning.
 
-### Phase 3 — Cinematic animation
+### Phase 3 - Cinematic animation
 
 Implement the approved animation direction section by section:
 
@@ -1592,7 +1592,7 @@ Implement the approved animation direction section by section:
 5. Countdown and venue reveal-on-scroll only.
 6. Closing natural scrolling with minimal parallax.
 
-### Phase 4 — Transitions and functionality
+### Phase 4 - Transitions and functionality
 
 - Refine silk and floral transitions.
 - Implement the real countdown.
@@ -1600,7 +1600,7 @@ Implement the approved animation direction section by section:
 - Verify reduced-motion behavior.
 - Refine responsive animation settings.
 
-### Phase 5 — Performance and quality assurance
+### Phase 5 - Performance and quality assurance
 
 - Optimize image delivery.
 - Verify font loading.

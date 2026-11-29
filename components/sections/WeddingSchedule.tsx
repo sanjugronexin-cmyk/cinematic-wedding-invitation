@@ -46,7 +46,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
           "linear-gradient(180deg, #FBE5CA 0%, #FADCB3 8%, #FBE4C9 25%, #FCEEE1 50%, #FBE6CC 74%, #FBE5CA 100%)",
       }}
     >
-      {/* Z1 — Atmospheric Distant Temple Gopuram (Lower Horizon) */}
+      {/* Z1 - Atmospheric Distant Temple Gopuram (Lower Horizon) */}
       <div
         data-schedule-layer="background-temple"
         aria-hidden="true"
@@ -62,7 +62,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
         </div>
       </div>
 
-      {/* Z2 — Atmospheric Faded Palm Trees (Left & Right Lower Horizon) */}
+      {/* Z2 - Atmospheric Faded Palm Trees (Left & Right Lower Horizon) */}
       <div
         data-schedule-layer="tree-left"
         aria-hidden="true"
@@ -93,7 +93,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
         </div>
       </div>
 
-      {/* Z4 — Golden Architectural Pillars & Upper Floral Arch Framing */}
+      {/* Z4 - Golden Architectural Pillars & Upper Floral Arch Framing */}
       <div
         data-schedule-layer="pillar-left"
         aria-hidden="true"
@@ -124,7 +124,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
         </div>
       </div>
 
-      {/* Z5 — Hanging Floral Garlands & Lit Brass Temple Lamps */}
+      {/* Z5 - Hanging Floral Garlands & Lit Brass Temple Lamps */}
       <div
         data-schedule-layer="hanging-lamps"
         aria-hidden="true"
@@ -156,7 +156,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
         </div>
       </div>
 
-      {/* Z10 — Central Heading, Narrative Intro & Three Ornamental Ceremony Cards */}
+      {/* Z10 - Central Heading, Narrative Intro & Three Ornamental Ceremony Cards */}
       <div className="relative z-10 mx-auto flex w-full max-w-[1060px] flex-col items-center text-center pt-[10vw] md:pt-16 lg:pt-20 pb-[64vw] md:pb-[clamp(320px,34vw,440px)] lg:pb-[clamp(350px,30vw,460px)]">
         {/* Heading Block */}
         <motion.div
@@ -332,7 +332,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
         </ol>
       </div>
 
-      {/* Z5 — Stone Platform Ground Plane */}
+      {/* Z5 - Stone Platform Ground Plane */}
       <div
         data-schedule-layer="stone-platform"
         aria-hidden="true"
@@ -348,7 +348,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
         </div>
       </div>
 
-      {/* Z6 — Lit Standing Brass Lamp, Floral Bowl & Hibiscus Grounded on Platform */}
+      {/* Z6 - Lit Standing Brass Lamp, Floral Bowl & Hibiscus Grounded on Platform */}
       <div
         data-schedule-layer="foreground-lamp"
         aria-hidden="true"
@@ -364,7 +364,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
         </div>
       </div>
 
-      {/* Z7 — Lower Corner Floral Arrangements */}
+      {/* Z7 - Lower Corner Floral Arrangements */}
       <div
         data-schedule-layer="bottom-flowers"
         aria-hidden="true"

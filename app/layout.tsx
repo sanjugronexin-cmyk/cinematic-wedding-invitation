@@ -27,11 +27,11 @@ const libreBaskerville = Libre_Baskerville({
 });
 
 export const metadata: Metadata = {
-  title: "A Sacred Union — Wedding Invitation",
+  title: "A Sacred Union Wedding Invitation",
   description:
     "A cinematic South Indian wedding invitation celebrating sacred rituals, family blessings, and joyful moments.",
   openGraph: {
-    title: "A Sacred Union — Wedding Invitation",
+    title: "A Sacred Union Wedding Invitation",
     description:
       "A cinematic South Indian wedding invitation celebrating sacred rituals, family blessings, and joyful moments.",
     type: "website",
