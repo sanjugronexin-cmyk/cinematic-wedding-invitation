@@ -1,7 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { motion } from "motion/react";
 import { DecorativeImage } from "@/components/ui/DecorativeImage";
+import { EASE_LUXURY, VIEWPORT_ONCE } from "@/lib/motion";
 import {
   computeCountdownSnapshot,
   getInitialCountdownSnapshot,
@@ -104,14 +106,22 @@ export function CountdownTimer({
         aria-label="Wedding countdown"
         className="grid w-full max-w-[760px] grid-cols-4 items-center gap-x-[2.6%] min-[360px]:gap-x-[3.2%] md:gap-x-7 lg:gap-x-9 px-[4.5%] min-[360px]:px-[6%] md:px-10"
       >
-        {COUNTDOWN_UNITS.map((unit) => {
+        {COUNTDOWN_UNITS.map((unit, index) => {
           const displayValue = snapshot.values[unit.key];
           const isLongDays = unit.key === "days" && displayValue.length >= 3;
 
           return (
-            <li
+            <motion.li
               key={unit.key}
               data-countdown-layer={unit.layerName}
+              initial={{ opacity: 0, y: 28 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={VIEWPORT_ONCE}
+              transition={{
+                duration: 0.95,
+                delay: 0.1 + index * 0.12,
+                ease: EASE_LUXURY,
+              }}
               className="w-full"
             >
               <div className="relative w-full aspect-[842/1314] flex flex-col items-center justify-center text-center">
@@ -159,7 +169,7 @@ export function CountdownTimer({
                   </div>
                 </div>
               </div>
-            </li>
+            </motion.li>
           );
         })}
       </ol>

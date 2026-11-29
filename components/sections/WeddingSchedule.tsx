@@ -1,4 +1,12 @@
+"use client";
+
+import { motion } from "motion/react";
 import { DecorativeImage } from "@/components/ui/DecorativeImage";
+import {
+  EASE_LUXURY,
+  VIEWPORT_ONCE,
+  useIsCompactViewport,
+} from "@/lib/motion";
 import type { AssetId } from "@/lib/asset-manifest";
 import type { CeremonyItem, WeddingConfig } from "@/lib/wedding-config";
 
@@ -25,6 +33,9 @@ const CEREMONY_ART_SIZE_MAP: Record<CeremonyItem["id"], string> = {
 };
 
 export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
+  const isCompact = useIsCompactViewport();
+  const cardRiseDistance = isCompact ? 28 : 40;
+
   return (
     <section
       id="wedding-schedule"
@@ -148,8 +159,12 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
       {/* Z10 — Central Heading, Narrative Intro & Three Ornamental Ceremony Cards */}
       <div className="relative z-10 mx-auto flex w-full max-w-[1060px] flex-col items-center text-center pt-[10vw] md:pt-16 lg:pt-20 pb-[64vw] md:pb-[clamp(320px,34vw,440px)] lg:pb-[clamp(350px,30vw,460px)]">
         {/* Heading Block */}
-        <div
+        <motion.div
           data-schedule-layer="heading"
+          initial={{ opacity: 0, y: 22 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={VIEWPORT_ONCE}
+          transition={{ duration: 1.05, ease: EASE_LUXURY }}
           className="flex w-full flex-col items-center px-5"
         >
           <div
@@ -214,7 +229,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
           <p className="mt-[0.8vw] md:mt-2 max-w-[82vw] md:max-w-[560px] font-invitation-body text-maroon/95 text-[clamp(0.68rem,2.75vw,1.04rem)] leading-[1.6]">
             {config.scheduleIntro}
           </p>
-        </div>
+        </motion.div>
 
         {/* Chronological Three-Column Ceremony Composition (1-col graceful fallback below 360px) */}
         <ol className="mt-[6vw] min-[360px]:mt-[13vw] md:mt-20 lg:mt-24 grid w-full grid-cols-1 min-[360px]:grid-cols-3 items-start gap-y-6 gap-x-[2.2%] md:gap-x-6 lg:gap-x-9 px-[6vw] min-[360px]:px-[2.6%] md:px-10 lg:px-14">
@@ -225,9 +240,17 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
             const artSizeClass = CEREMONY_ART_SIZE_MAP[ceremony.id];
 
             return (
-              <li
+              <motion.li
                 key={ceremony.id}
                 data-schedule-layer={layerName}
+                initial={{ opacity: 0, y: cardRiseDistance }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={VIEWPORT_ONCE}
+                transition={{
+                  duration: 1.05,
+                  delay: index * 0.22,
+                  ease: EASE_LUXURY,
+                }}
                 className={`mx-auto w-full max-w-[235px] min-[360px]:max-w-none md:max-w-[265px] lg:max-w-[295px] ${
                   isElevatedCenter
                     ? "min-[360px]:-mt-[11.5vw] md:-mt-12 lg:-mt-14"
@@ -303,7 +326,7 @@ export function WeddingSchedule({ config }: WeddingScheduleSectionProps) {
                     </div>
                   </div>
                 </article>
-              </li>
+              </motion.li>
             );
           })}
         </ol>

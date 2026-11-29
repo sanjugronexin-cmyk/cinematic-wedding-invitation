@@ -1,4 +1,8 @@
+"use client";
+
+import { motion } from "motion/react";
 import { DecorativeImage } from "@/components/ui/DecorativeImage";
+import { EASE_LUXURY, VIEWPORT_ONCE, VIEWPORT_TIGHT } from "@/lib/motion";
 import type { AssetId } from "@/lib/asset-manifest";
 import type { WeddingConfig } from "@/lib/wedding-config";
 
@@ -18,6 +22,7 @@ interface GalleryPhotoSlotConfig {
   readonly layerName: string;
   readonly positionClass: string;
   readonly sizes: string;
+  readonly revealDelay: number;
 }
 
 const GALLERY_PHOTO_LAYOUT: readonly GalleryPhotoSlotConfig[] = [
@@ -27,6 +32,7 @@ const GALLERY_PHOTO_LAYOUT: readonly GalleryPhotoSlotConfig[] = [
     layerName: "central-portrait",
     positionClass: "left-[30.5%] top-0 w-[39%] z-4",
     sizes: "(max-width: 768px) 39vw, 320px",
+    revealDelay: 0.06,
   },
   {
     slot: "upper-left",
@@ -34,6 +40,7 @@ const GALLERY_PHOTO_LAYOUT: readonly GalleryPhotoSlotConfig[] = [
     layerName: "upper-left-photo",
     positionClass: "left-[1.2%] top-[21.5%] w-[29.7%] z-3",
     sizes: "(max-width: 768px) 30vw, 245px",
+    revealDelay: 0.2,
   },
   {
     slot: "upper-right",
@@ -41,6 +48,7 @@ const GALLERY_PHOTO_LAYOUT: readonly GalleryPhotoSlotConfig[] = [
     layerName: "upper-right-photo",
     positionClass: "left-[70.3%] top-[22%] w-[28.2%] z-3",
     sizes: "(max-width: 768px) 28vw, 232px",
+    revealDelay: 0.34,
   },
   {
     slot: "lower-left",
@@ -48,6 +56,7 @@ const GALLERY_PHOTO_LAYOUT: readonly GalleryPhotoSlotConfig[] = [
     layerName: "lower-left-photo",
     positionClass: "left-[2%] top-[62.6%] w-[28%] z-3",
     sizes: "(max-width: 768px) 28vw, 230px",
+    revealDelay: 0.48,
   },
   {
     slot: "lower-right",
@@ -55,6 +64,7 @@ const GALLERY_PHOTO_LAYOUT: readonly GalleryPhotoSlotConfig[] = [
     layerName: "lower-right-photo",
     positionClass: "left-[69.5%] top-[62.6%] w-[27.8%] z-3",
     sizes: "(max-width: 768px) 28vw, 228px",
+    revealDelay: 0.62,
   },
   {
     slot: "center-lower",
@@ -62,6 +72,7 @@ const GALLERY_PHOTO_LAYOUT: readonly GalleryPhotoSlotConfig[] = [
     layerName: "lower-center-photo",
     positionClass: "left-[31.9%] top-[52.4%] w-[36.2%] z-4",
     sizes: "(max-width: 768px) 36vw, 298px",
+    revealDelay: 0.74,
   },
 ] as const;
 
@@ -148,8 +159,12 @@ export function Gallery({ config }: GallerySectionProps) {
       {/* Z10 — Editorial Heading, Asymmetric 6-Photo Stage & Lower Divider */}
       <div className="relative z-10 mx-auto flex w-full max-w-[920px] flex-col items-center text-center pt-[4.2vw] md:pt-12 lg:pt-14 pb-[19vw] md:pb-[clamp(165px,18.5vw,330px)]">
         {/* Lotus, Eyebrow, Divider & Script Heading */}
-        <div
+        <motion.div
           data-gallery-layer="heading"
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={VIEWPORT_ONCE}
+          transition={{ duration: 1.05, ease: EASE_LUXURY }}
           className="flex w-full flex-col items-center px-5"
         >
           <div className="flex w-full flex-col items-center">
@@ -193,15 +208,23 @@ export function Gallery({ config }: GallerySectionProps) {
           >
             {config.galleryIntro}
           </p>
-        </div>
+        </motion.div>
 
         {/* Asymmetric Six-Photograph Gallery Composition Container (Proportional Across All Viewports) */}
         <div className="relative mt-[3.2vw] md:mt-7 lg:mt-8 w-full max-w-[820px] aspect-[100/93]">
           {GALLERY_PHOTO_LAYOUT.map((item) => (
-            <figure
+            <motion.figure
               key={item.slot}
               data-gallery-layer={item.layerName}
-              className={`absolute m-0 ${item.positionClass}`}
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={VIEWPORT_TIGHT}
+              transition={{
+                duration: 1.1,
+                delay: item.revealDelay,
+                ease: EASE_LUXURY,
+              }}
+              className={`absolute m-0 origin-center ${item.positionClass}`}
             >
               <div className="w-full">
                 <DecorativeImage
@@ -212,14 +235,18 @@ export function Gallery({ config }: GallerySectionProps) {
                   className="w-full"
                 />
               </div>
-            </figure>
+            </motion.figure>
           ))}
         </div>
 
         {/* Lower Ornamental Divider */}
-        <div
+        <motion.div
           data-gallery-layer="bottom-divider"
           aria-hidden="true"
+          initial={{ opacity: 0, scaleX: 0.86 }}
+          whileInView={{ opacity: 1, scaleX: 1 }}
+          viewport={VIEWPORT_ONCE}
+          transition={{ duration: 0.95, delay: 0.25, ease: EASE_LUXURY }}
           className="decorative-layer mt-[5.2vw] md:mt-10 w-[32vw] max-w-[235px] md:w-52"
         >
           <div className="w-full">
@@ -230,7 +257,7 @@ export function Gallery({ config }: GallerySectionProps) {
               className="w-full"
             />
           </div>
-        </div>
+        </motion.div>
       </div>
 
       {/* Z6 — Lower Edge-to-Edge Maroon Silk Drape */}

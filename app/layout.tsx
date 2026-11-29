@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Lora, MonteCarlo, Libre_Baskerville } from "next/font/google";
+import { MotionProvider } from "@/components/motion/MotionProvider";
 import "./globals.css";
 
 const lora = Lora({
@@ -50,7 +51,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${lora.variable} ${monteCarlo.variable} ${libreBaskerville.variable} min-h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <MotionProvider>{children}</MotionProvider>
+      </body>
     </html>
   );
 }

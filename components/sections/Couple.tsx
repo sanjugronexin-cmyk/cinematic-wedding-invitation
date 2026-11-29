@@ -1,4 +1,12 @@
+"use client";
+
+import { motion } from "motion/react";
 import { DecorativeImage } from "@/components/ui/DecorativeImage";
+import {
+  EASE_LUXURY,
+  VIEWPORT_ONCE,
+  useIsCompactViewport,
+} from "@/lib/motion";
 import type { WeddingConfig } from "@/lib/wedding-config";
 
 export interface CoupleSectionProps {
@@ -6,6 +14,10 @@ export interface CoupleSectionProps {
 }
 
 export function Couple({ config }: CoupleSectionProps) {
+  const isCompact = useIsCompactViewport();
+  const slideDistance = isCompact ? 24 : 42;
+  const infoSlideDistance = isCompact ? 18 : 30;
+
   return (
     <section
       id="couple"
@@ -144,8 +156,12 @@ export function Couple({ config }: CoupleSectionProps) {
       {/* Z10 — Central Editorial Header, Side-by-Side Portraits & Parent Introductions */}
       <div className="relative z-10 mx-auto flex w-full max-w-[920px] flex-col items-center text-center pt-[8vw] md:pt-14 lg:pt-16 pb-[37.5vw] md:pb-[clamp(290px,36vw,420px)] lg:pb-[clamp(360px,36vw,500px)]">
         {/* Top Lotus, Eyebrow, Common Divider & Section Script Title */}
-        <div
+        <motion.div
           data-couple-layer="header"
+          initial={{ opacity: 0, y: 22 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={VIEWPORT_ONCE}
+          transition={{ duration: 1.05, ease: EASE_LUXURY }}
           className="flex w-full flex-col items-center px-4"
         >
           <div
@@ -187,14 +203,18 @@ export function Couple({ config }: CoupleSectionProps) {
           >
             Meet Our Couple
           </h2>
-        </div>
+        </motion.div>
 
         {/* Portrait Stage + Hanging Filigree Pendant + Vertical Center Rule */}
         <div className="relative mt-[1.4vw] md:mt-3 w-full">
           {/* Hanging Pendant Ornament centered under "Meet Our Couple" & dipping between portraits */}
-          <div
+          <motion.div
             data-couple-layer="top-divider"
             aria-hidden="true"
+            initial={{ opacity: 0, y: -12 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={VIEWPORT_ONCE}
+            transition={{ duration: 1.0, delay: 0.16, ease: EASE_LUXURY }}
             className="decorative-layer pointer-events-none mx-auto w-[23.5vw] max-w-[140px] md:w-32 -mb-[19.8vw] md:-mb-24 relative z-12"
           >
             <div className="w-full origin-top">
@@ -205,14 +225,18 @@ export function Couple({ config }: CoupleSectionProps) {
                 className="w-full"
               />
             </div>
-          </div>
+          </motion.div>
 
           {/* Mandatory 2-Column Side-by-Side Portrait & Info Composition (All Viewports including 320px+) */}
           <div className="relative grid grid-cols-2 items-start gap-x-[4.4%] md:gap-x-10 lg:gap-x-14 px-[6.4%] md:px-12 lg:px-16">
             {/* Subtle Vertical Gold Divider between lower halves of the two frames */}
-            <div
+            <motion.div
               data-couple-layer="center-divider"
               aria-hidden="true"
+              initial={{ opacity: 0, scaleY: 0.8 }}
+              whileInView={{ opacity: 1, scaleY: 1 }}
+              viewport={VIEWPORT_ONCE}
+              transition={{ duration: 1.0, delay: 0.3, ease: EASE_LUXURY }}
               className="decorative-layer pointer-events-none absolute left-1/2 -translate-x-1/2 top-[34.5vw] md:top-[250px] lg:top-[275px] z-11 w-[4.8vw] max-w-[28px] md:w-6"
             >
               <div className="w-full origin-center">
@@ -223,12 +247,16 @@ export function Couple({ config }: CoupleSectionProps) {
                   className="w-full"
                 />
               </div>
-            </div>
+            </motion.div>
 
-            {/* LEFT COLUMN — THE BRIDE */}
+            {/* LEFT COLUMN — THE BRIDE (reveals gently from the left) */}
             <article className="flex flex-col items-center text-center min-w-0">
-              <div
+              <motion.div
                 data-couple-layer="bride-portrait"
+                initial={{ opacity: 0, x: -slideDistance }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={VIEWPORT_ONCE}
+                transition={{ duration: 1.15, delay: 0.14, ease: EASE_LUXURY }}
                 className="w-full max-w-[300px] lg:max-w-[330px]"
               >
                 <div className="w-full origin-center">
@@ -239,10 +267,14 @@ export function Couple({ config }: CoupleSectionProps) {
                     className="w-full"
                   />
                 </div>
-              </div>
+              </motion.div>
 
-              <div
+              <motion.div
                 data-couple-layer="bride-info"
+                initial={{ opacity: 0, x: -infoSlideDistance }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={VIEWPORT_ONCE}
+                transition={{ duration: 1.1, delay: 0.32, ease: EASE_LUXURY }}
                 className="mt-[2.8vw] md:mt-4 flex w-[106%] flex-col items-center"
               >
                 <h3 className="font-invitation-heading italic font-medium text-maroon text-[clamp(1rem,4.7vw,1.7rem)] leading-tight">
@@ -279,13 +311,17 @@ export function Couple({ config }: CoupleSectionProps) {
                     className="w-full"
                   />
                 </div>
-              </div>
+              </motion.div>
             </article>
 
-            {/* RIGHT COLUMN — THE GROOM */}
+            {/* RIGHT COLUMN — THE GROOM (reveals gently from the right) */}
             <article className="flex flex-col items-center text-center min-w-0">
-              <div
+              <motion.div
                 data-couple-layer="groom-portrait"
+                initial={{ opacity: 0, x: slideDistance }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={VIEWPORT_ONCE}
+                transition={{ duration: 1.15, delay: 0.14, ease: EASE_LUXURY }}
                 className="w-full max-w-[300px] lg:max-w-[330px]"
               >
                 <div className="w-full origin-center">
@@ -296,10 +332,14 @@ export function Couple({ config }: CoupleSectionProps) {
                     className="w-full"
                   />
                 </div>
-              </div>
+              </motion.div>
 
-              <div
+              <motion.div
                 data-couple-layer="groom-info"
+                initial={{ opacity: 0, x: infoSlideDistance }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={VIEWPORT_ONCE}
+                transition={{ duration: 1.1, delay: 0.32, ease: EASE_LUXURY }}
                 className="mt-[2.8vw] md:mt-4 flex w-[106%] flex-col items-center"
               >
                 <h3 className="font-invitation-heading italic font-medium text-maroon text-[clamp(1rem,4.7vw,1.7rem)] leading-tight">
@@ -336,7 +376,7 @@ export function Couple({ config }: CoupleSectionProps) {
                     className="w-full"
                   />
                 </div>
-              </div>
+              </motion.div>
             </article>
           </div>
         </div>

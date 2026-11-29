@@ -5,6 +5,17 @@ const nextConfig: NextConfig = {
   output: "standalone",
   cacheComponents: true,
   partialPrefetching: true,
+  allowedDevOrigins: [
+    "*.run.app",
+    "**.run.app",
+    "*.google.com",
+    "**.google.com",
+    "*.googleusercontent.com",
+    "**.googleusercontent.com",
+  ],
+  images: {
+    qualities: [75, 88, 90],
+  },
   turbopack: {
     rules: {
       "*.css": {

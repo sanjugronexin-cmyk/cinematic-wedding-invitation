@@ -1,5 +1,9 @@
+"use client";
+
+import { motion } from "motion/react";
 import { CountdownTimer } from "@/components/ui/CountdownTimer";
 import { DecorativeImage } from "@/components/ui/DecorativeImage";
+import { EASE_LUXURY, VIEWPORT_ONCE } from "@/lib/motion";
 import type { WeddingConfig } from "@/lib/wedding-config";
 
 export interface CountdownVenueSectionProps {
@@ -118,8 +122,12 @@ export function CountdownVenue({ config }: CountdownVenueSectionProps) {
       {/* Z10 — Central Countdown & Venue Editorial Composition */}
       <div className="relative z-10 mx-auto flex w-full max-w-[920px] flex-col items-center text-center pt-[5.2vw] md:pt-12 lg:pt-14 pb-[21vw] md:pb-[clamp(140px,16vw,220px)]">
         {/* Lotus, "Countdown", "TO OUR WEDDING", Divider */}
-        <div
+        <motion.div
           data-countdown-layer="countdown-heading"
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={VIEWPORT_ONCE}
+          transition={{ duration: 1.05, ease: EASE_LUXURY }}
           className="flex w-full flex-col items-center px-5"
         >
           <div className="flex w-full flex-col items-center">
@@ -157,7 +165,7 @@ export function CountdownVenue({ config }: CountdownVenueSectionProps) {
               />
             </div>
           </div>
-        </div>
+        </motion.div>
 
         {/* Four Ornamental Countdown Frames */}
         <CountdownTimer
@@ -167,16 +175,24 @@ export function CountdownVenue({ config }: CountdownVenueSectionProps) {
 
         {/* Venue Heading, Ornamental Frame & Directions Button */}
         <div className="mt-[8.5vw] md:mt-14 lg:mt-16 flex w-full flex-col items-center px-[5.5%] md:px-10">
-          <h3
+          <motion.h3
             data-countdown-layer="venue-heading"
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={VIEWPORT_ONCE}
+            transition={{ duration: 1.0, ease: EASE_LUXURY }}
             className="font-invitation-script text-maroon text-[clamp(2.2rem,11.2vw,4.25rem)] leading-[1.08] font-normal px-4 pt-[0.5vw] pb-[1vw] md:pt-1 md:pb-2"
           >
             {config.venue.heading}
-          </h3>
+          </motion.h3>
 
           {/* Ornamental Venue Address Frame */}
-          <div
+          <motion.div
             data-countdown-layer="venue-frame"
+            initial={{ opacity: 0, y: 32 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={VIEWPORT_ONCE}
+            transition={{ duration: 1.1, delay: 0.16, ease: EASE_LUXURY }}
             className="relative mt-[3.6vw] md:mt-6 w-full max-w-[660px] aspect-[2374/1086] flex items-center justify-center"
           >
             <div className="relative h-full w-full">
@@ -224,11 +240,15 @@ export function CountdownVenue({ config }: CountdownVenueSectionProps) {
                 </address>
               </div>
             </div>
-          </div>
+          </motion.div>
 
           {/* Ornamental Get Directions External Link Button */}
-          <div
+          <motion.div
             data-countdown-layer="directions-button"
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={VIEWPORT_ONCE}
+            transition={{ duration: 0.95, delay: 0.28, ease: EASE_LUXURY }}
             className="mt-[3.4vw] md:mt-7 flex justify-center w-full"
           >
             <a
@@ -263,7 +283,7 @@ export function CountdownVenue({ config }: CountdownVenueSectionProps) {
                 </svg>
               </span>
             </a>
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>
